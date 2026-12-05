@@ -1,5 +1,5 @@
-// build: 2026-12-05T04:00:25.345694
-const CACHE = "fkc-v-2026-12-05T0400253";
+// build: 2026-12-05T04:13:44.348727
+const CACHE = "fkc-v-2026-12-05T0413443";
 const PRECACHE = ["./", "./index.html", "./manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
